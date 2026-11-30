@@ -70,4 +70,4 @@ Anmeldung in Open WebUI und paperless-ngx mit den Demo-Zugangsdaten aus `.env` (
 
 Code: MIT (siehe `LICENSE`). Demo-Daten und Texte in `docs/`: CC BY 4.0.
 
-Zum Kanal: YouTube „Sinan Uçar | KI für Unternehmen“ · Beratung: [filandmuz.com](https://filandmuz.com)
+Zum Kanal: YouTube „Sinan Uçar | KI für Unternehmen“ · Beratung: [ki-in-betrieb.de](https://ki-in-betrieb.de)

@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://demo.haeuserhofer.filandmuz.com',
+  site: 'https://haeuserhofer-demo.vercel.app',
   trailingSlash: 'ignore',
   build: { format: 'directory' },
 });
