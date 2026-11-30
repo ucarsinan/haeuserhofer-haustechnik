@@ -1,6 +1,6 @@
 # Häuserhofer website (demo)
 
-Static Astro site for the fictional company Häuserhofer Haustechnik GmbH, planned for `demo.haeuserhofer.filandmuz.com`.
+Static Astro site for the fictional company Häuserhofer Haustechnik GmbH, published at `haeuserhofer-demo.vercel.app`.
 All facts come from the company bible; styles come from the Häuserhofer design system v1.0 (`src/styles/tokens.css` is generated from its `tokens.json`).
 
 ```bash

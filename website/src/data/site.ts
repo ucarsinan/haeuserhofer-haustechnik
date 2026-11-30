@@ -6,9 +6,9 @@ export const site = {
   titleSuffix: 'Häuserhofer Haustechnik (Demo)',
   channelUrl: 'https://www.youtube.com/@SinanUcarKI',
   channelName: 'Sinan Uçar | KI für Unternehmen',
-  operatorUrl: 'https://filandmuz.com',
-  imprintUrl: 'https://filandmuz.com/impressum',
-  privacyUrl: 'https://filandmuz.com/datenschutz',
+  operatorUrl: 'https://ki-in-betrieb.de',
+  imprintUrl: 'https://ki-in-betrieb.de/impressum',
+  privacyUrl: 'https://ki-in-betrieb.de/datenschutz',
 };
 
 export const nav = [
