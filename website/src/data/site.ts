@@ -1,3 +1,4 @@
+import fallakte from '../../../fallakte/fallakte.json';
 // All facts come from kanal/demo-firma/firmenbibel.md (v0.4.2). Nothing here may contradict it.
 
 export const site = {
@@ -116,18 +117,21 @@ export const process = [
   { title: 'Wartung', text: 'Wir erinnern Sie, wenn die Wartung fällig ist, und kommen mit Messgerät und Protokoll.', meta: 'Mit Wartungsvertrag' },
 ];
 
-// "Unser KI-Weg": the stages the series shows, in the order of consulting system v1.0
-// (kanal/beratungssystem/beratungssystem.md, section 5). No results are given away before an
-// episode is published; when one is, add `episode: { title, url }` to its stage.
+// "Unser KI-Weg": the 14 stations of the case file (../fallakte/fallakte.json), the single source
+// shared with ki-in-betrieb.de/fallstudie and the episode scripts. Never write stage texts here.
+
+export const caseStudyUrl = 'https://ki-in-betrieb.de/fallstudie';
+
 export type KiStage = {
-  label: string; title: string; text: string; episode?: { title: string; url: string };
+  id: string; label: string; title: string; text: string; caseUrl: string;
+  episode: { nummer: number; url: string | null };
 };
 
-export const kiWeg: KiStage[] = [
-  { label: 'Phase 1 bis 3', title: 'Wo steht der Betrieb?', text: 'Wir lassen uns genau ansehen: Abläufe, Daten, Programme, und wo heute im Büro die meiste Zeit verloren geht.' },
-  { label: 'Phase 4', title: 'Wo lohnt sich KI, und wo nicht?', text: 'Aus den Ideen wird ein Fahrplan. Die Geschäftsführung entscheidet schriftlich, was zuerst kommt und was nicht.' },
-  { label: 'Phase 5', title: 'Was darf das Team mit KI?', text: 'Klare Regeln für alle im Betrieb, eine Grundschulung und ein Weg, Bedenken zu melden.' },
-  { label: 'Freigabe 6.0 und Pilot', title: 'Der erste Fall: das Postfach', text: 'Ein kleiner, befristeter Test mit echten Mails. Vorher steht fest, ab wann er als Erfolg zählt.' },
-  { label: 'Phase 7 bis 9', title: 'Vom Test in den Alltag', text: 'Wenn der Test trägt: ein stabiles System, Schulung für alle, die damit arbeiten, und ein begleiteter Start.' },
-  { label: 'Phase 10', title: 'Was bringt es wirklich?', text: 'Wir prüfen regelmäßig Nutzen, Kosten und Fehler. Dann kommt der nächste Fall an die Reihe.' },
-];
+export const kiWeg: KiStage[] = fallakte.stationen.map((s, i) => ({
+  id: s.id,
+  label: `Station ${i + 1} · ${s.titel}`,
+  title: s.frage,
+  text: s.kurz,
+  caseUrl: `${caseStudyUrl}#${s.id}`,
+  episode: s.folge,
+}));
