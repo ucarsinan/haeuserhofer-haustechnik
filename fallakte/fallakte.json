@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "hinweis": "Fiktiver Beispielbetrieb. Die Häuserhofer Haustechnik GmbH gibt es nicht. Personen, Abläufe und Dokumente sind erfunden.",
   "zweck": "Diese Fallstudie zeigt, wie KI in Betrieb arbeitet: wie wir einen Betrieb kennenlernen, gemeinsam entscheiden und KI Schritt für Schritt einbauen. In Ihrem Betrieb läuft es nicht genauso. Sie bekommen aber ein Gefühl dafür, was auf Sie zukommt und wo Sie entscheiden.",
   "vorstellung": "Häuserhofer Haustechnik ist ein erfundener Heizungs- und Sanitärbetrieb mit 46 Beschäftigten. An ihm zeigt KI in Betrieb, wie eine KI-Einführung Schritt für Schritt abläuft. Personen, Abläufe und Dokumente sind erfunden.",
@@ -54,7 +54,7 @@
       "name": "Petra Hoffmann",
       "kurz": "Petra",
       "rolle": "Büroleitung",
-      "haltung": "Offen, aber überlastet. Wird Key-Userin für das Postfach."
+      "haltung": "Offen, aber überlastet. Wird feste Ansprechperson für das Postfach."
     },
     {
       "name": "Murat Demir",
@@ -79,12 +79,21 @@
       "kurz": "Lea",
       "rolle": "Auszubildende",
       "haltung": "Hat heimlich ChatGPT genutzt. Wird erste geschulte Nutzerin."
+    },
+    {
+      "name": "Andrea Fischer",
+      "kurz": "Andrea",
+      "rolle": "Angebote und Auftragsbearbeitung",
+      "haltung": "Neugierig, aber vorsichtig."
+    },
+    {
+      "name": "Tobias Meyer",
+      "kurz": "Tobias",
+      "rolle": "Disposition Kundendienst",
+      "haltung": "„Hauptsache, es funktioniert.“"
     }
   ],
-  "nebenpersonen": [
-    "Andrea",
-    "Tobias"
-  ],
+  "nebenpersonen": [],
   "stationen": [
     {
       "id": "s1",
@@ -136,12 +145,12 @@
       "vorgehen": [
         "Das Angebot gilt nur für die Analyse, zu einem Festpreis. Die Umsetzung ist ein eigener, späterer Auftrag. So bleibt die Analyse neutral.",
         "Eine Neutralitätserklärung hält fest: keine Provisionen, keine bevorzugten Produkte, und der Betrieb darf mit jedem anderen umsetzen.",
-        "Wir legen fest, wie viel Zeit das Team einplanen muss, damit der Alltag weiterläuft."
+        "Wir legen mit Werner fest, wie viel Zeit das Team einplanen muss, damit der Alltag weiterläuft."
       ],
       "tor": "T2",
       "entscheidung": "Werner unterschreibt den Analyseauftrag.",
       "ergebnis": "Umfang, Zeitbedarf und Ergebnis der Analyse sind schriftlich vereinbart.",
-      "fehler": "keiner",
+      "fehler": "Nichts.",
       "ihrBetrieb": "Sie kaufen zuerst nur Klarheit. Ob und mit wem Sie danach etwas umsetzen, entscheiden Sie frei.",
       "belege": [
         "D2.1 Angebot Analyse (Auszug)",
@@ -297,7 +306,7 @@
       "phase": "6.0 + 6",
       "fall": "postfach",
       "frage": "Wie startet man einen Pilot richtig?",
-      "kurz": "Das Postfach wird mit Testsatz, vorher festgelegten Grenzen und menschlicher Freigabe erprobt.",
+      "kurz": "Das Postfach wird mit einer Prüfsammlung echter Mails, vorher festgelegten Grenzen und menschlicher Freigabe erprobt.",
       "lage": "Das Kundenpostfach ist die größte Last im Büro. Anfragen bleiben liegen, Kunden warten.",
       "personen": [
         "Petra",
@@ -307,7 +316,7 @@
       ],
       "vorgehen": [
         "Freigabe des Falls: Welche Daten, welche Risiken, wer trägt die Verantwortung? Erst danach fließen echte Mails.",
-        "Testsatz aus echten Mails, von Petra vorher eingeordnet. Daran wird jede Version gemessen.",
+        "Eine Prüfsammlung aus echten Mails, die Petra vorher eingeordnet hat. Daran wird jede Version gemessen.",
         "Erfolgsgrenzen vorher festlegen, ebenso die Grenze, ab der sofort abgebrochen wird. So entscheidet später nicht das Bauchgefühl.",
         "Die KI sortiert nur vor und schlägt Antworten vor. Jede Antwort gibt ein Mensch frei."
       ],
@@ -337,7 +346,7 @@
       "phase": "6 + 7",
       "fall": "postfach",
       "frage": "Weitermachen oder stoppen?",
-      "kurz": "Der Pilot wird gegen die vorher festgelegten Grenzen geprüft, einmal angepasst und abgenommen.",
+      "kurz": "Die Auswertung prüft den Pilot gegen die vorher festgelegten Grenzen. Nach einer Anpassung wird die Lösung abgenommen.",
       "lage": "Der Pilot ist vorbei. Das Team hat eine Meinung, aber zählt die?",
       "personen": [
         "Werner",
@@ -349,12 +358,12 @@
         "Wir prüfen gegen die Grenzen, die vorher festgelegt wurden, nicht gegen Wünsche.",
         "Das Team gibt Rückmeldung mit fünf festen Fragen.",
         "Wir erlauben genau eine Anpassung und prüfen dann noch einmal. Ein endloses Nachbessern verbrennt Vertrauen.",
-        "Danach entsteht eine stabile Lösung mit einer Abnahme gegen den Testsatz."
+        "Danach entsteht eine stabile Lösung. Abgenommen wird sie mit derselben Prüfsammlung."
       ],
       "tor": "T6, T7",
       "entscheidung": "Werner entscheidet: weitermachen, mit einer Anpassung. Die Abnahme liegt vor.",
       "ergebnis": "Das Büro bekommt eine geprüfte Lösung für das Postfach.",
-      "fehler": "Petra fürchtet, dass das Freigabe-Protokoll ihre Arbeit überwacht. Wir legen fest, dass es das System bewertet und nicht die Person.",
+      "fehler": "Petra fürchtet, dass das Freigabe-Protokoll ihre Arbeit überwacht. Wir halten schriftlich fest, dass es das System bewertet und nicht die Person.",
       "ihrBetrieb": "Sie entscheiden auf einer klaren Grundlage. Auch „Stopp“ ist ein erlaubtes Ergebnis.",
       "belege": [
         "D6.3 Rückmeldung",
@@ -373,11 +382,11 @@
     },
     {
       "id": "s8",
-      "titel": "Schulung und Livegang",
+      "titel": "Schulung und Start im Alltag",
       "phase": "8 + 9",
       "fall": "postfach",
       "frage": "Was passiert, wenn alle damit arbeiten?",
-      "kurz": "Schulung am eigenen Ablauf, eine Key-Userin und ein begleiteter Start bringen den Fall in den Alltag.",
+      "kurz": "Schulung am eigenen Ablauf, eine feste Ansprechperson im Team und ein begleiteter Start bringen den Fall in den Alltag.",
       "lage": "Aus dem Pilot wird Alltag. Jetzt arbeiten alle im Büro damit, nicht nur die Testgruppe.",
       "personen": [
         "Petra",
@@ -387,7 +396,7 @@
       ],
       "vorgehen": [
         "Schulung am eigenen Ablauf, auch der Umgang mit falschen Vorschlägen.",
-        "Eine Key-Userin mit Zeitbudget und Vertretung, damit Fragen nicht liegen bleiben.",
+        "Eine feste Ansprechperson im Team, mit Zeit dafür und einer Vertretung, damit Fragen nicht liegen bleiben.",
         "Begleiteter Start mit festen Kriterien, wann die Begleitung endet. Er endet nach Kriterien, nicht nach dem Kalender.",
         "Übergabe mit klaren Zuständigkeiten, auch für die Qualität der KI."
       ],
@@ -426,12 +435,12 @@
       ],
       "vorgehen": [
         "Klaus wird nicht gedrängt. Er entscheidet, was er teilt. Ohne sein Vertrauen gibt es keinen Fall.",
-        "Lokal oder Cloud entscheidet der Fall: Hier geht es um Firmenwissen ohne Kundendaten, aber Werner besteht auf einem eigenen Server. Wir prüfen beide Wege und wählen lokal.",
+        "Lokal oder Cloud entscheidet der Fall. Hier geht es um Firmenwissen ohne Kundendaten, also wäre beides möglich. Den Ausschlag gibt Werners Bedingung, das Wissen im eigenen Haus zu behalten. Auch das ist ein sachlicher Grund. Wir prüfen beide Wege, und der Betrieb wählt lokal.",
         "Eine Wissenssuche über Handbuch, Preisliste, Verträge und das abgeschriebene Heft. Jede Antwort zeigt ihre Fundstelle.",
         "Rechte-Test vor dem Start: Wer darf was sehen? Verträge sind nicht für alle bestimmt."
       ],
       "tor": null,
-      "entscheidung": "Freigabe, Pilot und Livegang laufen wie bei Fall 1, nur verdichtet.",
+      "entscheidung": "Freigabe, Pilot und Start im Alltag laufen wie bei Fall 1, nur kürzer.",
       "ergebnis": "Die Werkstatt fragt die Suche, bevor sie Klaus fragt. Klaus prüft die Antworten und ergänzt sie.",
       "fehler": "Bei einer Frage zur Werkzeugausleihe nennt die Suche eine alte Fassung des Handbuchs. Daraus folgt die Regel, dass jede Quelle eine gültige Fassung hat.",
       "ihrBetrieb": "Wissen, das an einer Person hängt, kann man sichern. Ob das lokal oder in der Cloud geschieht, entscheiden Ihre Daten und Ihre Bedingungen.",
@@ -507,9 +516,9 @@
         "Sicherheits-Abbruch: Wenn eine Angabe fehlt oder unsicher ist, fragt der Entwurf nach, statt zu raten."
       ],
       "tor": null,
-      "entscheidung": "Freigabe, Pilot und Livegang laufen wie bei Fall 1, nur verdichtet.",
+      "entscheidung": "Freigabe, Pilot und Start im Alltag laufen wie bei Fall 1, nur kürzer.",
       "ergebnis": "Angebote entstehen schneller, und jede Zahl prüft ein Mensch vor dem Versand.",
-      "fehler": "Im Test nimmt ein Entwurf einen früheren Staffelpreis für ein Hydraulik-Paket an, den es so nicht gab. Der Sicherheits-Abbruch greift: Die überarbeitete Antwort fragt nach der früheren Angebotsnummer. (Das ist der heutige Probelauf „Paketbestellung“ auf ki-in-betrieb.de.)",
+      "fehler": "Im Probelauf fragt ein Kunde nach dem „Staffelpreis vom letzten Mal“. Dafür gibt es keinen Beleg. Der erste Entwurf fragt nur vage zurück, auf welche Vereinbarung sich der Kunde bezieht. Nach der Prüfung fragt die Antwort gezielt nach einer früheren Angebots- oder Auftragsnummer. Das PDF zu dieser Station zeigt den Ablauf.",
       "ihrBetrieb": "KI kann auch mit alter Software arbeiten, wenn die Daten sauber übergeben werden. Ihre Mitarbeiter geben jeden Preis frei.",
       "belege": [
         "Posteingang, Preisliste und Prüfung der Paketbestellung (PDF)",
@@ -542,12 +551,12 @@
       "vorgehen": [
         "Regelmäßige Prüfung jedes Falls: Nutzen, laufende Kosten, Fehler. Das ist im Kalender fest eingeplant.",
         "Einzelne Aufgabe und ganzer Betrieb werden getrennt betrachtet. Eine schnellere Aufgabe heißt noch nicht, dass der Betrieb besser läuft.",
-        "Bei jeder Änderung am System läuft der Testsatz erneut."
+        "Bei jeder Änderung am System läuft die Prüfsammlung erneut."
       ],
       "tor": "T10",
       "entscheidung": "Fall 1 und Fall 2 laufen weiter. Ein Teil von Fall 3 wird eingestellt, weil der Aufwand für die Pflege der Bausteine höher ist als der Nutzen bei seltenen Angeboten.",
       "ergebnis": "Jeder Fall hat einen Verantwortlichen und einen Prüftermin.",
-      "fehler": "Ein Modell wird vom Anbieter abgekündigt. Der Wechsel wird mit dem Testsatz geprüft, bevor er live geht.",
+      "fehler": "Ein Modell wird vom Anbieter abgekündigt. Der Wechsel wird mit der Prüfsammlung geprüft, bevor er im Alltag ankommt.",
       "ihrBetrieb": "KI ist kein einmaliger Kauf. Sie prüfen regelmäßig, ob es sich lohnt, und dürfen auch abschalten.",
       "belege": [
         "D10.2 Vergleich Ausgangslage und heute (in Worten)",
@@ -565,10 +574,10 @@
     },
     {
       "id": "s13",
-      "titel": "Wo wir abgeraten haben",
+      "titel": "Abgeraten",
       "phase": "4, Rückblick",
       "fall": null,
-      "frage": "Wo haben wir abgeraten?",
+      "frage": "Welche Ideen fielen durch?",
       "kurz": "Telefon-Bot und automatische Disposition bleiben abgelehnt. Der Notaus funktioniert.",
       "lage": "Nicht jede Idee aus dem Fahrplan war gut. Manche klangen gut und wären teuer geworden.",
       "personen": [
