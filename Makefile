@@ -15,7 +15,7 @@ COMPOSE  := docker compose
 CHAT_MODEL      ?= gemma3:12b
 EMBEDDING_MODEL ?= bge-m3
 
-.PHONY: help check-env setup models data up down load reset test test-ki logs status clean
+.PHONY: help check-env setup models data up down load reset test test-ki logs status clean fallakte
 
 help: ## Diese Hilfe
 	@grep -hE '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-9s %s\n", $$1, $$2}'
@@ -68,3 +68,6 @@ status: ## Status der Dienste
 
 clean: ## Erzeugte Daten und Python-Umgebung löschen (Dienste bleiben)
 	rm -rf $(DATA) $(VENV)
+
+fallakte: ## Fallakte prüfen (Zahlenregel, Pflichtfelder, Personen)
+	node fallakte/check.mjs

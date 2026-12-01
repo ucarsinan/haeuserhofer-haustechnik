@@ -1,0 +1,640 @@
+{
+  "version": "1.0.0",
+  "hinweis": "Fiktiver Beispielbetrieb. Die Häuserhofer Haustechnik GmbH gibt es nicht. Personen, Abläufe und Dokumente sind erfunden.",
+  "zweck": "Diese Fallstudie zeigt, wie KI in Betrieb arbeitet: wie wir einen Betrieb kennenlernen, gemeinsam entscheiden und KI Schritt für Schritt einbauen. In Ihrem Betrieb läuft es nicht genauso. Sie bekommen aber ein Gefühl dafür, was auf Sie zukommt und wo Sie entscheiden.",
+  "vorstellung": "Häuserhofer Haustechnik ist ein erfundener Heizungs- und Sanitärbetrieb mit 46 Beschäftigten. An ihm zeigt KI in Betrieb, wie eine KI-Einführung Schritt für Schritt abläuft. Personen, Abläufe und Dokumente sind erfunden.",
+  "rahmen": {
+    "betrieb": "Heizungs- und Sanitärbetrieb mit 46 Beschäftigten, gegründet 1987. Er baut und wartet Heizungen, Wärmepumpen, Lüftungen und Bäder. Eine eigene Werkstatt montiert Wärmepumpen-Pakete für andere Betriebe vor.",
+    "ausloeser": "Ein großer Kunde aus der Wohnungswirtschaft schickt einen Lieferanten-Fragebogen: „Setzen Sie KI ein? Wie schützen Sie die Daten unserer Mieter?“ Niemand im Betrieb kann antworten.",
+    "spannung": "Julia will KI schon lange. Werner blockt: „Erst eine Analyse. Kein Kauf, bevor ich verstehe, was wir tun.“",
+    "abschluss": "Ein Jahr später kommt die Lieferantenprüfung wieder. Diesmal beantwortet Häuserhofer jede Frage mit einem Beleg aus dem eigenen KI-Verzeichnis. Werner unterschreibt selbst."
+  },
+  "faelle": [
+    {
+      "id": "postfach",
+      "titel": "Fall 1 · Postfach",
+      "text": "Die KI sortiert Kundenmails vor und schlägt Antworten vor. Jede Antwort gibt ein Mensch frei.",
+      "stationen": [
+        "s6",
+        "s7",
+        "s8"
+      ]
+    },
+    {
+      "id": "wissen",
+      "titel": "Fall 2 · Wissen sichern",
+      "text": "Eine lokale Suche macht das Wissen des Werkstattleiters auffindbar, mit Fundstelle zu jeder Antwort.",
+      "stationen": [
+        "s9"
+      ]
+    },
+    {
+      "id": "angebote",
+      "titel": "Fall 3 · Angebote",
+      "text": "Die KI entwirft Angebote für die alte Handwerkersoftware. Bei unsicheren Preisen fragt sie nach.",
+      "stationen": [
+        "s11"
+      ]
+    }
+  ],
+  "personen": [
+    {
+      "name": "Werner Häuserhofer",
+      "kurz": "Werner",
+      "rolle": "Gründer und Geschäftsführer",
+      "haltung": "Skeptisch. Entscheidet erst, wenn er versteht, was passiert."
+    },
+    {
+      "name": "Julia Häuserhofer",
+      "kurz": "Julia",
+      "rolle": "Prokuristin, Vertrieb und Digitalisierung",
+      "haltung": "Treibt KI voran und holt die Beratung ins Haus."
+    },
+    {
+      "name": "Petra Hoffmann",
+      "kurz": "Petra",
+      "rolle": "Büroleitung",
+      "haltung": "Offen, aber überlastet. Wird Key-Userin für das Postfach."
+    },
+    {
+      "name": "Murat Demir",
+      "kurz": "Murat",
+      "rolle": "Leitung Kundendienst",
+      "haltung": "Pragmatisch. Kommt mit, wenn er den Vorteil sieht."
+    },
+    {
+      "name": "Klaus Wagner",
+      "kurz": "Klaus",
+      "rolle": "Werkstattleiter",
+      "haltung": "„Das steht alles in meinem Kopf.“ Wird zum Wissensgeber."
+    },
+    {
+      "name": "Jonas Becker",
+      "kurz": "Jonas",
+      "rolle": "IT in Teilzeit",
+      "haltung": "Kritische Stimme für Datenschutz und Rechte."
+    },
+    {
+      "name": "Lea Schmidt",
+      "kurz": "Lea",
+      "rolle": "Auszubildende",
+      "haltung": "Hat heimlich ChatGPT genutzt. Wird erste geschulte Nutzerin."
+    }
+  ],
+  "nebenpersonen": [
+    "Andrea",
+    "Tobias"
+  ],
+  "stationen": [
+    {
+      "id": "s1",
+      "titel": "Erstkontakt",
+      "phase": "1",
+      "fall": null,
+      "frage": "Passt das zusammen?",
+      "kurz": "Ein kostenloses Gespräch klärt den Anlass und wer entscheidet. Werner stellt seine Bedingung: erst verstehen.",
+      "lage": "Julia ruft an. Der Fragebogen liegt seit Wochen auf ihrem Tisch, und intern nutzen schon einige heimlich ChatGPT.",
+      "personen": [
+        "Julia",
+        "Werner"
+      ],
+      "vorgehen": [
+        "Wir führen ein kostenloses Gespräch per Video. Es geht um den Anlass, nicht um Werkzeuge, weil der Anlass zeigt, was wirklich drängt.",
+        "Wir fragen, wer entscheidet. Hier ist das Werner und nicht Julia. Ohne den Entscheider im Boot scheitert jedes Projekt.",
+        "Wir schreiben eine Zusammenfassung auf einer Seite, damit beide dasselbe Bild haben."
+      ],
+      "tor": "T1",
+      "entscheidung": "Beide Seiten sagen: Eine Analyse lohnt sich. Werner stellt seine Bedingung „erst verstehen“, und wir nehmen sie in den Auftrag auf.",
+      "ergebnis": "Der Anlass ist klar, der Entscheider ist bekannt, und die Bedingung steht fest.",
+      "fehler": "Julia wollte am liebsten sofort „ChatGPT für alle“. Wir haben das bewusst zurückgestellt.",
+      "ihrBetrieb": "Das erste Gespräch kostet nichts und verpflichtet zu nichts. Sie schildern einen konkreten Anlass, und wir sagen ehrlich, ob eine Analyse sinnvoll ist.",
+      "belege": [
+        "D1.5 Zusammenfassung Erstgespräch",
+        "R1 Lieferanten-Fragebogen"
+      ],
+      "zitat": {
+        "person": "Werner",
+        "text": "„Erst verstehen, dann kaufen.“"
+      },
+      "folge": {
+        "nummer": 1,
+        "url": null
+      }
+    },
+    {
+      "id": "s2",
+      "titel": "Angebot und Vertrag",
+      "phase": "2",
+      "fall": null,
+      "frage": "Was wird beauftragt, und was nicht?",
+      "kurz": "Beauftragt wird nur die Analyse, mit Neutralitätserklärung. Die Umsetzung wäre ein eigener Auftrag.",
+      "lage": "Werner will wissen, worauf er sich einlässt, und er will keinen Verkäufer im Haus.",
+      "personen": [
+        "Werner",
+        "Julia"
+      ],
+      "vorgehen": [
+        "Das Angebot gilt nur für die Analyse, zu einem Festpreis. Die Umsetzung ist ein eigener, späterer Auftrag. So bleibt die Analyse neutral.",
+        "Eine Neutralitätserklärung hält fest: keine Provisionen, keine bevorzugten Produkte, und der Betrieb darf mit jedem anderen umsetzen.",
+        "Wir legen fest, wie viel Zeit das Team einplanen muss, damit der Alltag weiterläuft."
+      ],
+      "tor": "T2",
+      "entscheidung": "Werner unterschreibt den Analyseauftrag.",
+      "ergebnis": "Umfang, Zeitbedarf und Ergebnis der Analyse sind schriftlich vereinbart.",
+      "fehler": "keiner",
+      "ihrBetrieb": "Sie kaufen zuerst nur Klarheit. Ob und mit wem Sie danach etwas umsetzen, entscheiden Sie frei.",
+      "belege": [
+        "D2.1 Angebot Analyse (Auszug)",
+        "D2.5 Neutralitätserklärung"
+      ],
+      "zitat": {
+        "person": "Werner",
+        "text": "„Und wenn rauskommt, dass wir gar nichts brauchen?“ Antwort: „Dann steht genau das im Bericht.“"
+      },
+      "folge": {
+        "nummer": 1,
+        "url": null
+      }
+    },
+    {
+      "id": "s3",
+      "titel": "Analyse",
+      "phase": "3",
+      "fall": null,
+      "frage": "Wo steht der Betrieb wirklich?",
+      "kurz": "Gespräche mit jeder Rolle, ein Tag Mitlaufen, eine Inventur und eine anonyme Umfrage zeigen, wo es wirklich hakt.",
+      "lage": "Das Postfach läuft über, Angebote dauern Tage, Belege liegen auf Papier, und das Wissen über alte Anlagen steckt in den Köpfen.",
+      "personen": [
+        "Werner",
+        "Julia",
+        "Petra",
+        "Murat",
+        "Klaus",
+        "Jonas",
+        "Lea",
+        "Andrea",
+        "Tobias"
+      ],
+      "vorgehen": [
+        "Auftragsklärung mit der Geschäftsführung: Was soll besser werden, was darf nicht passieren, wer hat Zeit? Ohne das gibt es keinen Maßstab.",
+        "Ankündigung an alle, bevor jemand befragt wird. Werner sagt selbst: „Hier verliert keiner seinen Job.“ Angst verfälscht jede Analyse.",
+        "Gespräche mit jeder Rolle, alle mit demselben Leitfaden, damit die Antworten vergleichbar sind.",
+        "Einen Tag mitlaufen, im Büro und bei einem Störungseinsatz. Was Menschen beschreiben und was sie tun, unterscheidet sich.",
+        "Programme, Ablagen und Listen aufnehmen und eine anonyme Umfrage zur KI-Nutzung machen."
+      ],
+      "tor": "T3",
+      "entscheidung": "Der Analysebericht wird übergeben, und Werner bestätigt den Empfang.",
+      "ergebnis": "Eine Baustellen-Karte zeigt acht Baustellen. Nur ein Teil davon sind KI-Themen. Drei Sofortmaßnahmen gelten ab sofort: eine Sofort-Regel für KI-Dienste, eine Anfrage zur E-Rechnung und eine Anfrage zum veralteten Server.",
+      "fehler": "Die Geschäftsführung hat deutlich unterschätzt, wie viele heimlich KI nutzen. Einige haben dabei Kundendaten eingegeben.",
+      "ihrBetrieb": "Die Analyse beginnt mit Gesprächen, nicht mit einem Programm. Ihr Team braucht dafür etwas Zeit, und Sie entscheiden vorher, wer mitmacht. Am Ende wissen Sie, was dringend ist, auch wenn es nichts mit KI zu tun hat.",
+      "belege": [
+        "D3.1 Auftragsklärung",
+        "D3.2 Ankündigung",
+        "D3.3 Gesprächsnotizen (pseudonym)",
+        "D3.4 Ablauf Störung",
+        "D3.5 Inventur",
+        "D3.7 Reifegrad-Profil",
+        "D3.8 Baustellen-Karte",
+        "D3.9 Sofortmaßnahmen",
+        "D3.10 Analysebericht",
+        "D3.12 Umfrage",
+        "Kurzfilm „Vor dem Start“ (stumm)"
+      ],
+      "zitat": {
+        "person": "Klaus",
+        "text": "„Das steht alles in meinem Kopf.“"
+      },
+      "folge": {
+        "nummer": 1,
+        "url": null
+      }
+    },
+    {
+      "id": "s4",
+      "titel": "Fahrplan",
+      "phase": "4",
+      "fall": null,
+      "frage": "Wo lohnt sich KI, und wo nicht?",
+      "kurz": "Drei Fälle werden angegangen, einer wird geparkt, zwei werden abgelehnt. Hier endet der Analyseauftrag.",
+      "lage": "Auf dem Tisch liegen viele Ideen. Julia will alles, Werner fragt: „Und was kostet mich das?“",
+      "personen": [
+        "Werner",
+        "Julia",
+        "Petra",
+        "Murat",
+        "Klaus"
+      ],
+      "vorgehen": [
+        "Für jede Idee gibt es einen Steckbrief auf einer Seite: Nutzen, Aufwand, Risiko, welche Daten nötig sind. So wird jede Idee gleich behandelt.",
+        "Zweistufige Bewertung: ein Grobfilter, dann eine Detailbewertung. Schwache Ideen fallen früh heraus.",
+        "Bauart und Datenort je Fall: fertiges Programm, einstellen oder selbst bauen, und lokal oder Cloud. Die Entscheidung ergibt sich aus dem Fall, nicht aus einem Glaubenssatz.",
+        "Laufende Kosten werden mitgedacht, nicht nur der Start."
+      ],
+      "tor": "T4",
+      "entscheidung": "Werner hält schriftlich fest: drei Fälle werden angegangen (Postfach, Wissen von Klaus, Angebote). Einer wird geparkt (Termine und Wartung). Zwei werden abgelehnt (Telefon-Bot, automatische Disposition). E-Rechnung und Server kommen vor jeder KI.",
+      "ergebnis": "Ein Fahrplan für zwölf Monate, produktneutral. Hier endet der Analyseauftrag. Ein Angebot zur Umsetzung kommt erst danach und separat. Häuserhofer hätte auch mit einem anderen Anbieter umsetzen können.",
+      "fehler": "Klaus zweifelt, dass sich „sein“ Fall rechnet. Wir nehmen den Zweifel ernst und starten mit dem Postfach.",
+      "ihrBetrieb": "Sie bekommen einen klaren Fahrplan mit „ja“, „später“ und „nein“. Ein „Nein“ ist genauso wertvoll, weil es Sie vor einer teuren Fehlinvestition schützt.",
+      "belege": [
+        "D4.1 Steckbriefe",
+        "D4.2 Bewertung",
+        "D4.3 Entscheidungsbaum Bauart und Datenort",
+        "D4.5 Fahrplan",
+        "D4.6 Entscheidungsprotokoll"
+      ],
+      "zitat": {
+        "person": "Werner",
+        "text": "„Drei Sachen. Nicht zehn.“"
+      },
+      "folge": {
+        "nummer": 2,
+        "url": null
+      }
+    },
+    {
+      "id": "s5",
+      "titel": "Regeln und Grundlagen",
+      "phase": "5",
+      "fall": null,
+      "frage": "Was darf das Team mit KI?",
+      "kurz": "Eine KI-Richtlinie mit Amnestie, Firmenkonten und eine Grundschulung gelten für alle.",
+      "lage": "Die Sofort-Regel gilt, ist aber nur ein Notbehelf. Es fehlen eine Richtlinie, freigegebene Werkzeuge und eine Ansprechperson für Datenschutz.",
+      "personen": [
+        "Werner",
+        "Jonas",
+        "Lea"
+      ],
+      "vorgehen": [
+        "Eine KI-Richtlinie auf wenigen Seiten: was erlaubt ist, was verboten ist, welches Werkzeug freigegeben ist. Regeln, die keiner liest, schützen niemanden.",
+        "Amnestie: Wer bisher heimlich KI genutzt hat, wird nicht bestraft. Sonst sagt niemand mehr die Wahrheit.",
+        "Firmenkonten statt Privatkonten und eine benannte externe Ansprechperson für Datenschutz.",
+        "Grundschulung für alle mit Nachweis, wie es der AI Act verlangt (KI-Kompetenz).",
+        "Ein Meldeweg, wenn etwas schiefgeht oder jemandem etwas komisch vorkommt."
+      ],
+      "tor": "T5",
+      "entscheidung": "Werner unterschreibt die Richtlinie. Sie gilt für alle.",
+      "ergebnis": "Klare Regeln, geschultes Team, ein KI-Verzeichnis ist angelegt.",
+      "fehler": "Ein Teil der Belegschaft hält die Schulung für überflüssig. Jonas warnt, dass ein freigegebenes Werkzeug allein noch keinen Datenschutz macht.",
+      "ihrBetrieb": "Vor dem ersten Pilot steht ein Fundament, das für den ganzen Betrieb gilt. Es wird einmal gelegt und jedes Jahr überprüft.",
+      "belege": [
+        "D5.1 KI-Richtlinie",
+        "D5.2 Schulungsnachweis",
+        "D5.3 KI-Verzeichnis",
+        "D5.7 Meldeweg"
+      ],
+      "zitat": {
+        "person": "Lea",
+        "text": "„Ich dachte, das merkt keiner.“"
+      },
+      "folge": {
+        "nummer": 3,
+        "url": null
+      }
+    },
+    {
+      "id": "s6",
+      "titel": "Freigabe und Pilot",
+      "phase": "6.0 + 6",
+      "fall": "postfach",
+      "frage": "Wie startet man einen Pilot richtig?",
+      "kurz": "Das Postfach wird mit Testsatz, vorher festgelegten Grenzen und menschlicher Freigabe erprobt.",
+      "lage": "Das Kundenpostfach ist die größte Last im Büro. Anfragen bleiben liegen, Kunden warten.",
+      "personen": [
+        "Petra",
+        "Andrea",
+        "Tobias",
+        "Jonas"
+      ],
+      "vorgehen": [
+        "Freigabe des Falls: Welche Daten, welche Risiken, wer trägt die Verantwortung? Erst danach fließen echte Mails.",
+        "Testsatz aus echten Mails, von Petra vorher eingeordnet. Daran wird jede Version gemessen.",
+        "Erfolgsgrenzen vorher festlegen, ebenso die Grenze, ab der sofort abgebrochen wird. So entscheidet später nicht das Bauchgefühl.",
+        "Die KI sortiert nur vor und schlägt Antworten vor. Jede Antwort gibt ein Mensch frei."
+      ],
+      "tor": "T6.0",
+      "entscheidung": "Werner und Jonas geben den Pilot frei.",
+      "ergebnis": "Der Pilot läuft für eine feste Zeit mit festen Regeln.",
+      "fehler": "In der ersten Woche ordnet die KI eine dringende Störungsmeldung als „normale Anfrage“ ein. Petra fängt sie bei der Freigabe ab. Die Regel für Störungen wird verschärft.",
+      "ihrBetrieb": "Ein Pilot ist ein Test mit Netz und doppeltem Boden. Sie wissen vorher, woran Erfolg gemessen wird und wann Schluss ist.",
+      "belege": [
+        "D6.0 Freigabe",
+        "D6.5 Testsatz (Auszug)",
+        "D6.1 Pilot-Plan",
+        "D6.2 Prüfprotokoll"
+      ],
+      "zitat": {
+        "person": "Petra",
+        "text": "„Gut, dass ich das noch gesehen habe.“"
+      },
+      "folge": {
+        "nummer": 4,
+        "url": null
+      }
+    },
+    {
+      "id": "s7",
+      "titel": "Auswertung und Umsetzung",
+      "phase": "6 + 7",
+      "fall": "postfach",
+      "frage": "Weitermachen oder stoppen?",
+      "kurz": "Der Pilot wird gegen die vorher festgelegten Grenzen geprüft, einmal angepasst und abgenommen.",
+      "lage": "Der Pilot ist vorbei. Das Team hat eine Meinung, aber zählt die?",
+      "personen": [
+        "Werner",
+        "Petra",
+        "Julia",
+        "Jonas"
+      ],
+      "vorgehen": [
+        "Wir prüfen gegen die Grenzen, die vorher festgelegt wurden, nicht gegen Wünsche.",
+        "Das Team gibt Rückmeldung mit fünf festen Fragen.",
+        "Wir erlauben genau eine Anpassung und prüfen dann noch einmal. Ein endloses Nachbessern verbrennt Vertrauen.",
+        "Danach entsteht eine stabile Lösung mit einer Abnahme gegen den Testsatz."
+      ],
+      "tor": "T6, T7",
+      "entscheidung": "Werner entscheidet: weitermachen, mit einer Anpassung. Die Abnahme liegt vor.",
+      "ergebnis": "Das Büro bekommt eine geprüfte Lösung für das Postfach.",
+      "fehler": "Petra fürchtet, dass das Freigabe-Protokoll ihre Arbeit überwacht. Wir legen fest, dass es das System bewertet und nicht die Person.",
+      "ihrBetrieb": "Sie entscheiden auf einer klaren Grundlage. Auch „Stopp“ ist ein erlaubtes Ergebnis.",
+      "belege": [
+        "D6.3 Rückmeldung",
+        "D6.4 Pilot-Auswertung",
+        "D7.3 Abnahmeprotokoll",
+        "D7.4 System-Karte"
+      ],
+      "zitat": {
+        "person": "Werner",
+        "text": "„Weitermachen. Aber Petra entscheidet, was rausgeht.“"
+      },
+      "folge": {
+        "nummer": 5,
+        "url": null
+      }
+    },
+    {
+      "id": "s8",
+      "titel": "Schulung und Livegang",
+      "phase": "8 + 9",
+      "fall": "postfach",
+      "frage": "Was passiert, wenn alle damit arbeiten?",
+      "kurz": "Schulung am eigenen Ablauf, eine Key-Userin und ein begleiteter Start bringen den Fall in den Alltag.",
+      "lage": "Aus dem Pilot wird Alltag. Jetzt arbeiten alle im Büro damit, nicht nur die Testgruppe.",
+      "personen": [
+        "Petra",
+        "Andrea",
+        "Tobias",
+        "Murat"
+      ],
+      "vorgehen": [
+        "Schulung am eigenen Ablauf, auch der Umgang mit falschen Vorschlägen.",
+        "Eine Key-Userin mit Zeitbudget und Vertretung, damit Fragen nicht liegen bleiben.",
+        "Begleiteter Start mit festen Kriterien, wann die Begleitung endet. Er endet nach Kriterien, nicht nach dem Kalender.",
+        "Übergabe mit klaren Zuständigkeiten, auch für die Qualität der KI."
+      ],
+      "tor": "T8, T9",
+      "entscheidung": "Alle Beteiligten sind geschult, die Kriterien sind erfüllt, und die Übergabe ist unterschrieben.",
+      "ergebnis": "Fall 1 läuft im Alltag. Das Muster für alle weiteren Fälle steht.",
+      "fehler": "Murat findet das neue System umständlich und bleibt eine Zeit lang beim alten Weg. Er kommt erst mit, als er einen Vorteil für die Störungsmeldungen sieht.",
+      "ihrBetrieb": "Eine Lösung ist erst fertig, wenn Ihr Team sie im Alltag nutzt. Dafür gibt es eine feste Ansprechperson im eigenen Haus.",
+      "belege": [
+        "D8.1 Kurzanleitung",
+        "D8.3 Key-User-Steckbrief",
+        "D9.1 Go-Live-Checkliste",
+        "D9.3 Übergabeprotokoll"
+      ],
+      "zitat": {
+        "person": "Petra",
+        "text": "„Ich mache die Arbeit noch. Aber nicht mehr die Sucherei.“"
+      },
+      "folge": {
+        "nummer": 6,
+        "url": null
+      }
+    },
+    {
+      "id": "s9",
+      "titel": "Wissen sichern",
+      "phase": "6.0 bis 9",
+      "fall": "wissen",
+      "frage": "Firmenwissen sichern: lokal oder Cloud?",
+      "kurz": "Das Wissen des Werkstattleiters wird in einer lokalen Suche mit Fundstellen gesichert.",
+      "lage": "Klaus geht in einigen Jahren in Rente. Sein Wissen über Varianten der Pakete und alte Anlagen steht in einem schwarzen Heft und in seinem Kopf.",
+      "personen": [
+        "Klaus",
+        "Werner",
+        "Jonas"
+      ],
+      "vorgehen": [
+        "Klaus wird nicht gedrängt. Er entscheidet, was er teilt. Ohne sein Vertrauen gibt es keinen Fall.",
+        "Lokal oder Cloud entscheidet der Fall: Hier geht es um Firmenwissen ohne Kundendaten, aber Werner besteht auf einem eigenen Server. Wir prüfen beide Wege und wählen lokal.",
+        "Eine Wissenssuche über Handbuch, Preisliste, Verträge und das abgeschriebene Heft. Jede Antwort zeigt ihre Fundstelle.",
+        "Rechte-Test vor dem Start: Wer darf was sehen? Verträge sind nicht für alle bestimmt."
+      ],
+      "tor": null,
+      "entscheidung": "Freigabe, Pilot und Livegang laufen wie bei Fall 1, nur verdichtet.",
+      "ergebnis": "Die Werkstatt fragt die Suche, bevor sie Klaus fragt. Klaus prüft die Antworten und ergänzt sie.",
+      "fehler": "Bei einer Frage zur Werkzeugausleihe nennt die Suche eine alte Fassung des Handbuchs. Daraus folgt die Regel, dass jede Quelle eine gültige Fassung hat.",
+      "ihrBetrieb": "Wissen, das an einer Person hängt, kann man sichern. Ob das lokal oder in der Cloud geschieht, entscheiden Ihre Daten und Ihre Bedingungen.",
+      "belege": [
+        "D4.3 Entscheidung Datenort",
+        "D6.0 Freigabe",
+        "D6.6 Rechte-Test",
+        "Beispielantworten (Wartungsvertrag, Preisliste, Handbuch)"
+      ],
+      "zitat": {
+        "person": "Klaus",
+        "text": "„Wenn das Ding falsch liegt, sag ich's.“"
+      },
+      "folge": {
+        "nummer": 7,
+        "url": null
+      }
+    },
+    {
+      "id": "s10",
+      "titel": "E-Rechnung und Server",
+      "phase": "Fundament",
+      "fall": null,
+      "frage": "Warum musste KI hier warten?",
+      "kurz": "E-Rechnung und Server kommen vor jeder KI. Das ist ehrlich kein KI-Thema.",
+      "lage": "Die alte Handwerkersoftware kann keine E-Rechnungen, und der Server bekommt keine Sicherheitsupdates mehr. Beides ist Pflicht und hat nichts mit KI zu tun.",
+      "personen": [
+        "Petra",
+        "Jonas",
+        "Werner"
+      ],
+      "vorgehen": [
+        "Wir benennen das ehrlich als Nicht-KI-Thema und stellen es vor die KI-Fälle.",
+        "Systemhaus und Softwarehersteller machen Vorschläge. Wir helfen beim Vergleichen, verkaufen aber nichts.",
+        "Häuserhofer stellt mit dem Systemhaus um."
+      ],
+      "tor": null,
+      "entscheidung": "Werner entscheidet über Server und Software, auf Grundlage der Vergleiche.",
+      "ergebnis": "Das Fundament steht. Erst danach geht Fall 3 an die Software.",
+      "fehler": "Die E-Rechnung kam zu spät. Der Betrieb war eine Zeit lang im Verzug.",
+      "ihrBetrieb": "Manchmal ist die wichtigste Empfehlung keine KI. Erst das Fundament, dann die Erweiterung.",
+      "belege": [
+        "D3.9 Sofortmaßnahmen",
+        "Vergleich der Angebote (Auszug)",
+        "D9.1 Checkliste Umstellung"
+      ],
+      "zitat": {
+        "person": "Jonas",
+        "text": "„Das Rote zuerst.“"
+      },
+      "folge": {
+        "nummer": 8,
+        "url": null
+      }
+    },
+    {
+      "id": "s11",
+      "titel": "Angebote",
+      "phase": "6.0 bis 9",
+      "fall": "angebote",
+      "frage": "Wie entsteht ein Angebot schneller?",
+      "kurz": "Angebote entstehen schneller. Bei unsicheren Angaben fragt der Entwurf nach, statt zu raten.",
+      "lage": "Für jedes Angebot werden Preise und Texte aus alten Angeboten zusammengesucht. Die alte Software kann Daten nur als Liste (CSV) austauschen.",
+      "personen": [
+        "Julia",
+        "Petra",
+        "Tobias",
+        "Klaus"
+      ],
+      "vorgehen": [
+        "Preise und Textbausteine an einem Ort, bevor eine KI etwas entwirft. Ohne saubere Grundlage wird jeder Entwurf falsch.",
+        "Die KI entwirft das Angebot, und es wird als Liste in die alte Software übergeben. So bleibt die gewohnte Software führend.",
+        "Sicherheits-Abbruch: Wenn eine Angabe fehlt oder unsicher ist, fragt der Entwurf nach, statt zu raten."
+      ],
+      "tor": null,
+      "entscheidung": "Freigabe, Pilot und Livegang laufen wie bei Fall 1, nur verdichtet.",
+      "ergebnis": "Angebote entstehen schneller, und jede Zahl prüft ein Mensch vor dem Versand.",
+      "fehler": "Im Test nimmt ein Entwurf einen früheren Staffelpreis für ein Hydraulik-Paket an, den es so nicht gab. Der Sicherheits-Abbruch greift: Die überarbeitete Antwort fragt nach der früheren Angebotsnummer. (Das ist der heutige Probelauf „Paketbestellung“ auf ki-in-betrieb.de.)",
+      "ihrBetrieb": "KI kann auch mit alter Software arbeiten, wenn die Daten sauber übergeben werden. Ihre Mitarbeiter geben jeden Preis frei.",
+      "belege": [
+        "Posteingang, Preisliste und Prüfung der Paketbestellung (PDF)",
+        "D6.6 Übergabetest",
+        "D7.1 Anforderungen"
+      ],
+      "zitat": {
+        "person": "Tobias",
+        "text": "„Lieber eine Rückfrage als ein falscher Preis.“"
+      },
+      "folge": {
+        "nummer": 9,
+        "url": null
+      }
+    },
+    {
+      "id": "s12",
+      "titel": "Betrieb",
+      "phase": "10",
+      "fall": null,
+      "frage": "Lohnt sich das noch?",
+      "kurz": "Jeder Fall wird regelmäßig geprüft. Ein Teil eines Falls wird eingestellt.",
+      "lage": "Die ersten Fälle laufen seit Monaten. Jetzt stellt Werner seine Kostenfrage erneut.",
+      "personen": [
+        "Werner",
+        "Julia",
+        "Petra",
+        "Jonas"
+      ],
+      "vorgehen": [
+        "Regelmäßige Prüfung jedes Falls: Nutzen, laufende Kosten, Fehler. Das ist im Kalender fest eingeplant.",
+        "Einzelne Aufgabe und ganzer Betrieb werden getrennt betrachtet. Eine schnellere Aufgabe heißt noch nicht, dass der Betrieb besser läuft.",
+        "Bei jeder Änderung am System läuft der Testsatz erneut."
+      ],
+      "tor": "T10",
+      "entscheidung": "Fall 1 und Fall 2 laufen weiter. Ein Teil von Fall 3 wird eingestellt, weil der Aufwand für die Pflege der Bausteine höher ist als der Nutzen bei seltenen Angeboten.",
+      "ergebnis": "Jeder Fall hat einen Verantwortlichen und einen Prüftermin.",
+      "fehler": "Ein Modell wird vom Anbieter abgekündigt. Der Wechsel wird mit dem Testsatz geprüft, bevor er live geht.",
+      "ihrBetrieb": "KI ist kein einmaliger Kauf. Sie prüfen regelmäßig, ob es sich lohnt, und dürfen auch abschalten.",
+      "belege": [
+        "D10.2 Vergleich Ausgangslage und heute (in Worten)",
+        "D10.3 Prüfprotokoll",
+        "D10.5 Änderungsprotokoll"
+      ],
+      "zitat": {
+        "person": "Werner",
+        "text": "„Was nichts bringt, fliegt raus.“"
+      },
+      "folge": {
+        "nummer": 10,
+        "url": null
+      }
+    },
+    {
+      "id": "s13",
+      "titel": "Wo wir abgeraten haben",
+      "phase": "4, Rückblick",
+      "fall": null,
+      "frage": "Wo haben wir abgeraten?",
+      "kurz": "Telefon-Bot und automatische Disposition bleiben abgelehnt. Der Notaus funktioniert.",
+      "lage": "Nicht jede Idee aus dem Fahrplan war gut. Manche klangen gut und wären teuer geworden.",
+      "personen": [
+        "Julia",
+        "Murat",
+        "Werner"
+      ],
+      "vorgehen": [
+        "Telefon-Bot: abgeraten, weil Kunden im Störungsfall einen Menschen erwarten und Fehler hier Folgen haben.",
+        "Automatische Disposition: abgeraten, weil die Planung von Wissen lebt, das in keinem System steht.",
+        "Notfallplan: Für jedes System gibt es einen Abschaltweg und einen Rückweg zur Handarbeit. Einmal wird er gezogen."
+      ],
+      "tor": null,
+      "entscheidung": "Beide Ideen bleiben abgelehnt und werden in einem Jahr neu geprüft.",
+      "ergebnis": "Der Betrieb weiß, warum er etwas nicht macht.",
+      "fehler": "Der Notaus wird einmal gezogen, als die Suche nach einem Update falsche Fundstellen zeigt. Der Rückweg funktioniert.",
+      "ihrBetrieb": "Gute Beratung sagt auch „nein“. Und jede Lösung lässt sich abschalten, ohne dass der Betrieb stillsteht.",
+      "belege": [
+        "D4.1 Steckbriefe mit „Nein“",
+        "D10.6 Notfall- und Abschaltplan"
+      ],
+      "zitat": {
+        "person": "Murat",
+        "text": "„Bei einem Rohrbruch will keiner mit einem Computer reden.“"
+      },
+      "folge": {
+        "nummer": 11,
+        "url": null
+      }
+    },
+    {
+      "id": "s14",
+      "titel": "Ein Jahr später",
+      "phase": "10 + 3/4",
+      "fall": null,
+      "frage": "Was hat sich verändert?",
+      "kurz": "Ein Jahr später beantwortet der Betrieb die Fragen des Kunden selbst, mit Belegen.",
+      "lage": "Die Lieferantenprüfung des großen Kunden kommt wieder, mit denselben Fragen wie vor einem Jahr.",
+      "personen": [
+        "Werner",
+        "Julia",
+        "Jonas"
+      ],
+      "vorgehen": [
+        "Rückblick in Worten: was besser geworden ist, was nicht, was gelernt wurde.",
+        "Ein leichter neuer Durchgang durch Analyse und Fahrplan, mit den Erfahrungen aus dem Betrieb.",
+        "Der nächste Fall wird vorbereitet: Termine und Wartung."
+      ],
+      "tor": null,
+      "entscheidung": "Werner unterschreibt den neuen Fahrplan und die Antwort an den Kunden selbst.",
+      "ergebnis": "Häuserhofer beantwortet jede KI- und Datenschutzfrage mit einem Beleg aus dem eigenen KI-Verzeichnis. Der Bogen vom Auslöser schließt sich.",
+      "fehler": "Nicht alles ist gelöst. Die offenen Stellen in der Servicetechnik bleiben, und das ist kein KI-Thema.",
+      "ihrBetrieb": "Nach einem Jahr haben Sie Regeln, laufende Lösungen und einen Plan für das nächste Jahr. Vor allem können Sie selbst erklären, was Sie mit KI tun.",
+      "belege": [
+        "R2 Antwort auf den Fragebogen (neue Fassung)",
+        "D5.3 KI-Verzeichnis",
+        "D4.5 Fahrplan Jahr 2"
+      ],
+      "zitat": {
+        "person": "Werner",
+        "text": "„Jetzt kann ich's selbst erklären.“"
+      },
+      "folge": {
+        "nummer": 12,
+        "url": null
+      }
+    }
+  ]
+}

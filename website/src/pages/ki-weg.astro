@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import SectionHead from '../components/SectionHead.astro';
 import Photo from '../components/Photo.astro';
-import { kiWeg, site } from '../data/site';
+import { caseStudyUrl, kiWeg, site } from '../data/site';
 ---
 <Base title="Unser KI-Weg" description="Wie Häuserhofer Schritt für Schritt KI einführt. Jede Etappe zeigt eine Folge der YouTube-Serie von Sinan Uçar.">
   <section class="page-hero" aria-labelledby="title">
@@ -20,7 +20,7 @@ import { kiWeg, site } from '../data/site';
 
   <section class="section" aria-labelledby="etappen">
     <div class="wrap">
-      <SectionHead id="etappen" label="Etappen" title="So gehen wir vor" lead="Die Reihenfolge steht fest. Was dabei herauskommt, erfahren Sie in der jeweiligen Folge." />
+      <SectionHead id="etappen" label="Etappen" title="So gehen wir vor" lead="Vierzehn Stationen, jede endet mit einer Entscheidung. Die ganze Fallstudie steht bei KI in Betrieb, die Geschichte zeigt die Serie." />
       <ol class="steps kiweg">
         {kiWeg.map((s) => (
           <li>
@@ -28,9 +28,10 @@ import { kiWeg, site } from '../data/site';
               <span class="step__meta kiweg__label">{s.label}</span>
               <b>{s.title}</b>
               <span class="step__text">{s.text}</span>
-              {s.episode
-                ? <a class="link-arrow kiweg__link" href={s.episode.url} rel="noopener noreferrer">{s.episode.title} <span aria-hidden="true">→</span></a>
-                : <span class="step__meta">Folge in Vorbereitung</span>}
+              <a class="link-arrow kiweg__link" href={s.caseUrl}>Ganze Station in der Fallstudie <span aria-hidden="true">→</span></a>
+              {s.episode.url
+                ? <a class="link-arrow kiweg__link" href={s.episode.url} rel="noopener noreferrer">Folge {s.episode.nummer} ansehen <span aria-hidden="true">→</span></a>
+                : <span class="step__meta">Folge {s.episode.nummer} der Serie</span>}
             </div>
           </li>
         ))}
@@ -42,6 +43,7 @@ import { kiWeg, site } from '../data/site';
     <div class="wrap">
       <SectionHead id="dahinter" label="Das Vorgehen dahinter" title="Erfundene Firma, echtes Vorgehen" lead="Häuserhofer gibt es nicht. Das Vorgehen in der Serie ist das Beratungssystem von KI in Betrieb, mit allen Phasen und Entscheidungen." />
       <p style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 24px;">
+        <a class="link-arrow" href={caseStudyUrl}>Die Fallstudie auf ki-in-betrieb.de <span aria-hidden="true">→</span></a>
         <a class="link-arrow" href={`${site.operatorUrl}/vorgehen`}>Das Vorgehen auf ki-in-betrieb.de <span aria-hidden="true">→</span></a>
         <a class="link-arrow" href={site.channelUrl} rel="noopener noreferrer">Zum YouTube-Kanal <span aria-hidden="true">→</span></a>
       </p>
