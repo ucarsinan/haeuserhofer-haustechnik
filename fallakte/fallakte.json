@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "hinweis": "Fiktiver Beispielbetrieb. Die Häuserhofer Haustechnik GmbH gibt es nicht. Personen, Abläufe und Dokumente sind erfunden.",
   "zweck": "Diese Fallstudie zeigt, wie KI in Betrieb arbeitet: wie wir einen Betrieb kennenlernen, gemeinsam entscheiden und KI Schritt für Schritt einbauen. In Ihrem Betrieb läuft es nicht genauso. Sie bekommen aber ein Gefühl dafür, was auf Sie zukommt und wo Sie entscheiden.",
   "vorstellung": "Häuserhofer Haustechnik ist ein erfundener Heizungs- und Sanitärbetrieb mit 46 Beschäftigten. An ihm zeigt KI in Betrieb, wie eine KI-Einführung Schritt für Schritt abläuft. Personen, Abläufe und Dokumente sind erfunden.",
@@ -193,7 +193,7 @@
       ],
       "tor": "T3",
       "entscheidung": "Der Analysebericht wird übergeben, und Werner bestätigt den Empfang.",
-      "ergebnis": "Eine Baustellen-Karte zeigt acht Baustellen. Nur ein Teil davon sind KI-Themen. Drei Sofortmaßnahmen gelten ab sofort: eine Sofort-Regel für KI-Dienste, eine Anfrage zur E-Rechnung und eine Anfrage zum veralteten Server.",
+      "ergebnis": "Eine Baustellen-Karte zeigt acht Baustellen. Nur ein Teil davon sind KI-Themen. Noch am selben Tag gilt eine einfache Regel für KI-Dienste. Auch die Anfragen zur E-Rechnung und zum veralteten Server gehen raus.",
       "fehler": "Die Geschäftsführung hat deutlich unterschätzt, wie viele heimlich KI nutzen. Einige haben dabei Kundendaten eingegeben.",
       "ihrBetrieb": "Die Analyse beginnt mit Gesprächen, nicht mit einem Programm. Ihr Team braucht dafür etwas Zeit, und Sie entscheiden vorher, wer mitmacht. Am Ende wissen Sie, was dringend ist, auch wenn es nichts mit KI zu tun hat.",
       "belege": [
@@ -240,8 +240,8 @@
         "Laufende Kosten werden mitgedacht, nicht nur der Start."
       ],
       "tor": "T4",
-      "entscheidung": "Werner hält schriftlich fest: drei Fälle werden angegangen (Postfach, Wissen von Klaus, Angebote). Einer wird geparkt (Termine und Wartung). Zwei werden abgelehnt (Telefon-Bot, automatische Disposition). E-Rechnung und Server kommen vor jeder KI.",
-      "ergebnis": "Ein Fahrplan für zwölf Monate, produktneutral. Hier endet der Analyseauftrag. Ein Angebot zur Umsetzung kommt erst danach und separat. Häuserhofer hätte auch mit einem anderen Anbieter umsetzen können.",
+      "entscheidung": "Werner hält schriftlich fest: drei Fälle werden angegangen (Postfach, Wissen von Klaus, Angebote). Einer wird geparkt (Termine und Wartung). Zwei werden abgelehnt (Telefon-Bot, automatische Disposition). E-Rechnung und Server kommen vor den Angeboten.",
+      "ergebnis": "Ein Fahrplan für zwölf Monate, der den Betrieb an keinen Hersteller bindet. Hier endet der Analyseauftrag. Ein Angebot zur Umsetzung kommt erst danach und separat. Häuserhofer hätte auch mit einem anderen Anbieter umsetzen können.",
       "fehler": "Klaus zweifelt, dass sich „sein“ Fall rechnet. Wir nehmen den Zweifel ernst und starten mit dem Postfach.",
       "ihrBetrieb": "Sie bekommen einen klaren Fahrplan mit „ja“, „später“ und „nein“. Ein „Nein“ ist genauso wertvoll, weil es Sie vor einer teuren Fehlinvestition schützt.",
       "belege": [
@@ -266,8 +266,8 @@
       "phase": "5",
       "fall": null,
       "frage": "Was darf das Team mit KI?",
-      "kurz": "Eine KI-Richtlinie mit Amnestie, Firmenkonten und eine Grundschulung gelten für alle.",
-      "lage": "Die Sofort-Regel gilt, ist aber nur ein Notbehelf. Es fehlen eine Richtlinie, freigegebene Werkzeuge und eine Ansprechperson für Datenschutz.",
+      "kurz": "Eine KI-Richtlinie mit Amnestie gilt für alle. Wer mit KI arbeitet, bekommt ein Firmenkonto und eine Grundschulung.",
+      "lage": "Die einfache Regel gilt, ist aber nur ein Notbehelf. Es fehlen eine Richtlinie, freigegebene Werkzeuge und eine Ansprechperson für Datenschutz.",
       "personen": [
         "Werner",
         "Jonas",
@@ -277,14 +277,14 @@
         "Eine KI-Richtlinie auf wenigen Seiten: was erlaubt ist, was verboten ist, welches Werkzeug freigegeben ist. Regeln, die keiner liest, schützen niemanden.",
         "Amnestie: Wer bisher heimlich KI genutzt hat, wird nicht bestraft. Sonst sagt niemand mehr die Wahrheit.",
         "Firmenkonten statt Privatkonten und eine benannte externe Ansprechperson für Datenschutz.",
-        "Grundschulung für alle mit Nachweis, wie es der AI Act verlangt (KI-Kompetenz).",
+        "Grundschulung für alle, die mit KI arbeiten. Der AI Act verlangt, dass Betriebe das KI-Wissen dieser Personen fördern. Wir halten die Teilnahme fest.",
         "Ein Meldeweg, wenn etwas schiefgeht oder jemandem etwas komisch vorkommt."
       ],
       "tor": "T5",
       "entscheidung": "Werner unterschreibt die Richtlinie. Sie gilt für alle.",
       "ergebnis": "Klare Regeln, geschultes Team, ein KI-Verzeichnis ist angelegt.",
       "fehler": "Ein Teil der Belegschaft hält die Schulung für überflüssig. Jonas warnt, dass ein freigegebenes Werkzeug allein noch keinen Datenschutz macht.",
-      "ihrBetrieb": "Vor dem ersten Pilot steht ein Fundament, das für den ganzen Betrieb gilt. Es wird einmal gelegt und jedes Jahr überprüft.",
+      "ihrBetrieb": "Vor dem ersten Probelauf steht ein Fundament, das für den ganzen Betrieb gilt. Es wird einmal gelegt und jedes Jahr überprüft.",
       "belege": [
         "D5.1 KI-Richtlinie",
         "D5.2 Schulungsnachweis",
@@ -302,10 +302,10 @@
     },
     {
       "id": "s6",
-      "titel": "Freigabe und Pilot",
+      "titel": "Freigabe und Probelauf",
       "phase": "6.0 + 6",
       "fall": "postfach",
-      "frage": "Wie startet man einen Pilot richtig?",
+      "frage": "Wie startet man einen Probelauf richtig?",
       "kurz": "Das Postfach wird mit einer Prüfsammlung echter Mails, vorher festgelegten Grenzen und menschlicher Freigabe erprobt.",
       "lage": "Das Kundenpostfach ist die größte Last im Büro. Anfragen bleiben liegen, Kunden warten.",
       "personen": [
@@ -321,10 +321,10 @@
         "Die KI sortiert nur vor und schlägt Antworten vor. Jede Antwort gibt ein Mensch frei."
       ],
       "tor": "T6.0",
-      "entscheidung": "Werner und Jonas geben den Pilot frei.",
-      "ergebnis": "Der Pilot läuft für eine feste Zeit mit festen Regeln.",
+      "entscheidung": "Werner und Jonas geben den Probelauf frei.",
+      "ergebnis": "Der Probelauf hat ein festes Ende und feste Regeln.",
       "fehler": "In der ersten Woche ordnet die KI eine dringende Störungsmeldung als „normale Anfrage“ ein. Petra fängt sie bei der Freigabe ab. Die Regel für Störungen wird verschärft.",
-      "ihrBetrieb": "Ein Pilot ist ein Test mit Netz und doppeltem Boden. Sie wissen vorher, woran Erfolg gemessen wird und wann Schluss ist.",
+      "ihrBetrieb": "Ein Probelauf ist ein Test mit Netz und doppeltem Boden. Sie wissen vorher, woran Erfolg gemessen wird und wann Schluss ist.",
       "belege": [
         "D6.0 Freigabe",
         "D6.5 Testsatz (Auszug)",
@@ -346,8 +346,8 @@
       "phase": "6 + 7",
       "fall": "postfach",
       "frage": "Weitermachen oder stoppen?",
-      "kurz": "Die Auswertung prüft den Pilot gegen die vorher festgelegten Grenzen. Nach einer Anpassung wird die Lösung abgenommen.",
-      "lage": "Der Pilot ist vorbei. Das Team hat eine Meinung, aber zählt die?",
+      "kurz": "Die Auswertung vergleicht den Probelauf mit den vorher festgelegten Grenzen. Nach einer Anpassung wird die Lösung abgenommen.",
+      "lage": "Der Probelauf ist vorbei. Das Team hat eine Meinung, aber zählt die?",
       "personen": [
         "Werner",
         "Petra",
@@ -387,7 +387,7 @@
       "fall": "postfach",
       "frage": "Was passiert, wenn alle damit arbeiten?",
       "kurz": "Schulung am eigenen Ablauf, eine feste Ansprechperson im Team und ein begleiteter Start bringen den Fall in den Alltag.",
-      "lage": "Aus dem Pilot wird Alltag. Jetzt arbeiten alle im Büro damit, nicht nur die Testgruppe.",
+      "lage": "Aus dem Probelauf wird Alltag. Jetzt arbeiten alle im Büro damit, nicht nur die Testgruppe.",
       "personen": [
         "Petra",
         "Andrea",
@@ -435,12 +435,12 @@
       ],
       "vorgehen": [
         "Klaus wird nicht gedrängt. Er entscheidet, was er teilt. Ohne sein Vertrauen gibt es keinen Fall.",
-        "Lokal oder Cloud entscheidet der Fall. Hier geht es um Firmenwissen ohne Kundendaten, also wäre beides möglich. Den Ausschlag gibt Werners Bedingung, das Wissen im eigenen Haus zu behalten. Auch das ist ein sachlicher Grund. Wir prüfen beide Wege, und der Betrieb wählt lokal.",
+        "Lokal oder Cloud entscheidet der Fall. Hier geht es vor allem um internes Firmenwissen. Mit den passenden Verträgen wäre beides möglich. Den Ausschlag gibt Werners Bedingung, das Wissen im eigenen Haus zu behalten. Auch das ist ein sachlicher Grund. Wir prüfen beide Wege, und der Betrieb wählt lokal.",
         "Eine Wissenssuche über Handbuch, Preisliste, Verträge und das abgeschriebene Heft. Jede Antwort zeigt ihre Fundstelle.",
         "Rechte-Test vor dem Start: Wer darf was sehen? Verträge sind nicht für alle bestimmt."
       ],
       "tor": null,
-      "entscheidung": "Freigabe, Pilot und Start im Alltag laufen wie bei Fall 1, nur kürzer.",
+      "entscheidung": "Freigabe, Probelauf und Start im Alltag laufen wie bei Fall 1, nur kürzer.",
       "ergebnis": "Die Werkstatt fragt die Suche, bevor sie Klaus fragt. Klaus prüft die Antworten und ergänzt sie.",
       "fehler": "Bei einer Frage zur Werkzeugausleihe nennt die Suche eine alte Fassung des Handbuchs. Daraus folgt die Regel, dass jede Quelle eine gültige Fassung hat.",
       "ihrBetrieb": "Wissen, das an einer Person hängt, kann man sichern. Ob das lokal oder in der Cloud geschieht, entscheiden Ihre Daten und Ihre Bedingungen.",
@@ -464,8 +464,8 @@
       "titel": "E-Rechnung und Server",
       "phase": "Fundament",
       "fall": null,
-      "frage": "Warum musste KI hier warten?",
-      "kurz": "E-Rechnung und Server kommen vor jeder KI. Das ist ehrlich kein KI-Thema.",
+      "frage": "Warum müssen die Angebote warten?",
+      "kurz": "E-Rechnung und Server kommen vor den Angeboten. Mit KI hat beides nichts zu tun.",
       "lage": "Die alte Handwerkersoftware kann keine E-Rechnungen, und der Server bekommt keine Sicherheitsupdates mehr. Beides ist Pflicht und hat nichts mit KI zu tun.",
       "personen": [
         "Petra",
@@ -473,7 +473,7 @@
         "Werner"
       ],
       "vorgehen": [
-        "Wir benennen das ehrlich als Nicht-KI-Thema und stellen es vor die KI-Fälle.",
+        "Wir sagen ehrlich, dass das kein KI-Thema ist, und ziehen es den Angeboten vor.",
         "Systemhaus und Softwarehersteller machen Vorschläge. Wir helfen beim Vergleichen, verkaufen aber nichts.",
         "Häuserhofer stellt mit dem Systemhaus um."
       ],
@@ -505,8 +505,8 @@
       "kurz": "Angebote entstehen schneller. Bei unsicheren Angaben fragt der Entwurf nach, statt zu raten.",
       "lage": "Für jedes Angebot werden Preise und Texte aus alten Angeboten zusammengesucht. Die alte Software kann Daten nur als Liste (CSV) austauschen.",
       "personen": [
+        "Andrea",
         "Julia",
-        "Petra",
         "Tobias",
         "Klaus"
       ],
@@ -516,12 +516,12 @@
         "Sicherheits-Abbruch: Wenn eine Angabe fehlt oder unsicher ist, fragt der Entwurf nach, statt zu raten."
       ],
       "tor": null,
-      "entscheidung": "Freigabe, Pilot und Start im Alltag laufen wie bei Fall 1, nur kürzer.",
+      "entscheidung": "Freigabe, Probelauf und Start im Alltag laufen wie bei Fall 1, nur kürzer.",
       "ergebnis": "Angebote entstehen schneller, und jede Zahl prüft ein Mensch vor dem Versand.",
-      "fehler": "Im Probelauf fragt ein Kunde nach dem „Staffelpreis vom letzten Mal“. Dafür gibt es keinen Beleg. Der erste Entwurf fragt nur vage zurück, auf welche Vereinbarung sich der Kunde bezieht. Nach der Prüfung fragt die Antwort gezielt nach einer früheren Angebots- oder Auftragsnummer. Das PDF zu dieser Station zeigt den Ablauf.",
+      "fehler": "Im Probelauf fragt ein Kunde nach dem „Staffelpreis vom letzten Mal“. Dafür gibt es keinen Beleg. Der erste Entwurf fragt nur vage zurück, auf welche Vereinbarung sich der Kunde bezieht. Nach der Prüfung fragt der Entwurf gezielt nach einer früheren Angebots- oder Auftragsnummer. Das PDF zu dieser Station zeigt den geprüften Entwurf.",
       "ihrBetrieb": "KI kann auch mit alter Software arbeiten, wenn die Daten sauber übergeben werden. Ihre Mitarbeiter geben jeden Preis frei.",
       "belege": [
-        "Posteingang, Preisliste und Prüfung der Paketbestellung (PDF)",
+        "Angebotsentwurf mit offener Preisfrage (PDF)",
         "D6.6 Übergabetest",
         "D7.1 Anforderungen"
       ],
@@ -628,7 +628,7 @@
       ],
       "tor": null,
       "entscheidung": "Werner unterschreibt den neuen Fahrplan und die Antwort an den Kunden selbst.",
-      "ergebnis": "Häuserhofer beantwortet jede KI- und Datenschutzfrage mit einem Beleg aus dem eigenen KI-Verzeichnis. Der Bogen vom Auslöser schließt sich.",
+      "ergebnis": "Häuserhofer beantwortet jede KI- und Datenschutzfrage mit einem Beleg aus dem eigenen KI-Verzeichnis.",
       "fehler": "Nicht alles ist gelöst. Die offenen Stellen in der Servicetechnik bleiben, und das ist kein KI-Thema.",
       "ihrBetrieb": "Nach einem Jahr haben Sie Regeln, laufende Lösungen und einen Plan für das nächste Jahr. Vor allem können Sie selbst erklären, was Sie mit KI tun.",
       "belege": [
