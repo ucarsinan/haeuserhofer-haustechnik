@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "hinweis": "Fiktiver Beispielbetrieb. Die Häuserhofer Haustechnik GmbH gibt es nicht. Personen, Abläufe und Dokumente sind erfunden.",
   "zweck": "Diese Fallstudie zeigt, wie KI in Betrieb arbeitet: wie wir einen Betrieb kennenlernen, gemeinsam entscheiden und KI Schritt für Schritt einbauen. In Ihrem Betrieb läuft es nicht genauso. Sie bekommen aber ein Gefühl dafür, was auf Sie zukommt und wo Sie entscheiden.",
   "vorstellung": "Häuserhofer Haustechnik ist ein erfundener Heizungs- und Sanitärbetrieb mit 46 Beschäftigten. An ihm zeigt KI in Betrieb, wie eine KI-Einführung Schritt für Schritt abläuft. Personen, Abläufe und Dokumente sind erfunden.",
@@ -193,7 +193,7 @@
       ],
       "tor": "T3",
       "entscheidung": "Der Analysebericht wird übergeben, und Werner bestätigt den Empfang.",
-      "ergebnis": "Eine Baustellen-Karte zeigt acht Baustellen. Nur ein Teil davon sind KI-Themen. Noch am selben Tag gilt eine einfache Regel für KI-Dienste. Auch die Anfragen zur E-Rechnung und zum veralteten Server gehen raus.",
+      "ergebnis": "Eine Übersicht zeigt acht Probleme im Betrieb. Nur ein Teil davon sind KI-Themen. Noch am selben Tag gilt eine einfache Regel für KI-Dienste. Auch die Anfragen zur E-Rechnung und zum veralteten Server gehen raus.",
       "fehler": "Die Geschäftsführung hat deutlich unterschätzt, wie viele heimlich KI nutzen. Einige haben dabei Kundendaten eingegeben.",
       "ihrBetrieb": "Die Analyse beginnt mit Gesprächen, nicht mit einem Programm. Ihr Team braucht dafür etwas Zeit, und Sie entscheiden vorher, wer mitmacht. Am Ende wissen Sie, was dringend ist, auch wenn es nichts mit KI zu tun hat.",
       "belege": [
@@ -397,7 +397,7 @@
       "vorgehen": [
         "Schulung am eigenen Ablauf, auch der Umgang mit falschen Vorschlägen.",
         "Eine feste Ansprechperson im Team, mit Zeit dafür und einer Vertretung, damit Fragen nicht liegen bleiben.",
-        "Begleiteter Start mit festen Kriterien, wann die Begleitung endet. Er endet nach Kriterien, nicht nach dem Kalender.",
+        "Begleiteter Start mit festen Kriterien. Die Begleitung endet, wenn das Team sicher damit arbeitet.",
         "Übergabe mit klaren Zuständigkeiten, auch für die Qualität der KI."
       ],
       "tor": "T8, T9",
